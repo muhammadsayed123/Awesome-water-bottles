@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price": 35,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8"
+  },
+  {
+    "id": 2,
+    "brand": "Milton",
+    "capacity": "1L",
+    "material": "Plastic",
+    "color": "Blue",
+    "price": 12,
+    "image": "https://images.unsplash.com/photo-1589363360147-4f3c4d8e2d8f"
+  },
+  {
+    "id": 3,
+    "brand": "Nalgene",
+    "capacity": "500ml",
+    "material": "BPA-Free Plastic",
+    "color": "Green",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1590080875852-ba44f83ff6c0"
+  },
+  {
+    "id": 4,
+    "brand": "CamelBak",
+    "capacity": "600ml",
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "price": 28,
+    "image": "https://images.unsplash.com/photo-1622445275576-721325763afe"
+  },
+  {
+    "id": 5,
+    "brand": "Tupperware",
+    "capacity": "1.5L",
+    "material": "Plastic",
+    "color": "Red",
+    "price": 10,
+    "image": "https://images.unsplash.com/photo-1616627983620-9d7f5e0d8b5a"
+  }
+]
